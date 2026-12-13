@@ -171,7 +171,9 @@ A ready-to-use dev container lives in `.devcontainer/`. Open the repository in
 VS Code and choose **Reopen in Container**, or use the Dev Containers CLI. It is
 based on the Node.js 22 image, adds the GitHub CLI and Docker-in-Docker
 features, and installs the same tooling used elsewhere (`eslint`, `prettier`,
-`vim`, `jq`) plus the Claude Code extension.
+`c8`, `vim`, `jq`) plus the Claude Code extension. The globally installed Node
+CLIs are pinned to the versions declared in `package.json` `devDependencies`,
+so container commands match CI.
 
 Host credentials are reused rather than re-authenticated: the host
 `.gitconfig`, `~/.ssh`, and `~/.config/gh` are bind-mounted directly into the
